@@ -1,8 +1,8 @@
 {
   "name": "lust-noir",
   "displayName": "Lust Noir",
-  "description": "Dark ash background with orchid and rose accents — inspired by Fullmetal Alchemist",
-  "version": "1.0.0",
+  "description": "Deep night-purple theme with rose accents and soft green strings",
+  "version": "2.0.0",
   "publisher": "RoyDeveloper",
   "icon": "icon.png",
   "license": "MIT",
@@ -11,9 +11,9 @@
     "url": "https://github.com/roydev-dw/lust-noir"
   },
   "homepage": "https://github.com/roydev-dw/lust-noir#readme",
-  "keywords": ["theme", "dark", "orchid", "rose", "fullmetal alchemist", "fma", "noir"],
+  "keywords": ["theme", "dark", "rose", "purple", "noir"],
   "galleryBanner": {
-    "color": "#141418",
+    "color": "#191724",
     "theme": "dark"
   },
   "engines": { "vscode": "^1.75.0" },
@@ -25,61 +25,6 @@
         "uiTheme": "vs-dark",
         "path": "./themes/lust-noir.json"
       }
-    ],
-    "configurationDefaults": {
-      "editor.fontFamily": "JetBrains Mono",
-      "editor.fontSize": 14,
-      "editor.fontWeight": "500",
-      "editor.lineHeight": 1.7,
-      "editor.fontLigatures": "'cv01', 'cv02', 'cv03', 'cv06', 'cv07', 'cv10', 'cv11', 'cv12', 'cv14', 'cv16', 'cv18', 'zero', 'calt'",
-      "editor.tabSize": 2,
-      "editor.wordWrap": "on",
-      "editor.cursorBlinking": "expand",
-      "editor.cursorStyle": "line",
-      "editor.bracketPairColorization.enabled": true,
-      "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
-      "editor.guides.bracketPairs": true,
-      "editor.hideCursorInOverviewRuler": true,
-      "editor.minimap.autohide": "mouseover",
-      "editor.overviewRulerBorder": false,
-      "editor.renderLineHighlight": "gutter",
-      "editor.renderWhitespace": "selection",
-      "editor.scrollbar.horizontal": "hidden",
-      "editor.scrollbar.vertical": "hidden",
-      "editor.stickyScroll.enabled": false,
-      "editor.showFoldingControls": "mouseover",
-      "editor.occurrencesHighlight": "off",
-      "editor.snippetSuggestions": "top",
-      "editor.detectIndentation": false,
-      "editor.matchBrackets": "always",
-      "workbench.sideBar.location": "right",
-      "workbench.tree.indent": 16,
-      "workbench.tree.renderIndentGuides": "none",
-      "workbench.tree.enableStickyScroll": false,
-      "explorer.compactFolders": false,
-      "breadcrumbs.enabled": false,
-      "custom-ui-style.font.sansSerif": "Dank Mono",
-      "custom-ui-style.stylesheet": {
-        ".editor-widget.find-widget": "box-shadow: none; border-radius: 4px",
-        ".monaco-action-bar.quick-input-inline-action-bar": "display: none",
-        ".monaco-editor .cursors-layer .cursor": "background-image: linear-gradient(135deg, #ffaffc 10%, #DA70D6 100%)",
-        ".monaco-editor .scroll-decoration": "display: none",
-        ".monaco-list-row.focused": "outline: none !important",
-        ".monaco-scrollable-element > .shadow.top": "display: none",
-        ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "outline: none !important",
-        ".monaco-workbench .part.editor > .content .editor-group-container > .title > .label-container > .title-label": "padding-left: 60px",
-        ".monaco-workbench .part.editor > .content .editor-group-container > .title.title-border-bottom:after": "display: none",
-        ".notification-toast": "box-shadow: none !important",
-        ".quick-input-list .scrollbar": "display: none",
-        ".quick-input-titlebar": "background: #100B15 !important",
-        ".quick-input-widget": "top: 50% !important; left: 50% !important; transform: translate(-50%, -50%) !important",
-        ".quick-input-widget.show-file-icons": "box-shadow: none !important",
-        ".sidebar": "border: none !important",
-        ".sidebar .title-label": "padding: 0 !important",
-        ".title .monaco-icon-label.file-icon": "margin: 0 60px",
-        ".title .monaco-icon-label:after": "margin-right: 0",
-        ".title.show-file-icons .label-container .monaco-icon-label.file-icon": "justify-content: center; padding: 0 !important"
-      }
-    }
+    ]
   }
 }
