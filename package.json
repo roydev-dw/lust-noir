@@ -1,9 +1,9 @@
 {
-  "name": "lust-noir",
-  "displayName": "Lust Noir",
+  "name": "lust-rose-noir",
+  "displayName": "Lust Rose Noir",
   "description": "Deep night-purple theme with rose accents and soft green strings",
-  "version": "2.0.0",
-  "publisher": "RoyDeveloper",
+  "version": "1.0.0",
+  "publisher": "roy-developer",
   "icon": "icon.png",
   "license": "MIT",
   "repository": {
@@ -21,9 +21,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "Lust Noir",
+        "label": "Lust Rose Noir",
         "uiTheme": "vs-dark",
-        "path": "./themes/lust-noir.json"
+        "path": "./themes/lust-rose-noir.json"
       }
     ]
   }

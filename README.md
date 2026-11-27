@@ -1,4 +1,4 @@
-# Lust Noir
+# Lust Rose Noir
 
 A dark VS Code theme with a deep night-purple background, rose accents and soft green strings.
 
@@ -6,7 +6,7 @@ A dark VS Code theme with a deep night-purple background, rose accents and soft 
 
 1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 2. Run **"Preferences: Color Theme"**
-3. Select **Lust Noir**
+3. Select **Lust Rose Noir**
 
 ## Palette
 
